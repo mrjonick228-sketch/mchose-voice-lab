@@ -84,7 +84,9 @@ Extract AAC with `node scripts/voice.mjs unwrap sound.act sound.aac`.
 
 ## License and credits
 
-Original code: [MIT](LICENSE). Vendor firmware and the FFmpeg core retain their respective licenses and rights; see [THIRD_PARTY.md](THIRD_PARTY.md). Factory binaries and user audio are not committed to source Git. Published factory assets remain unchanged and are checksum-pinned.
+Original code: [MIT](LICENSE). Vendor firmware and the FFmpeg core retain their respective licenses and rights; see [THIRD_PARTY.md](THIRD_PARTY.md). Factory binaries and private voice reference recordings are not committed to source Git. Published factory assets remain unchanged and are checksum-pinned.
+
+The [Russian V9 Pro 1015 MP3 prompts](assets/v9pro-ru/) were contributed by [mrjonick228-sketch](https://github.com/mrjonick228-sketch). The contributor permits use and redistribution of the unmodified MP3s; see [THIRD_PARTY.md](THIRD_PARTY.md) for the audio terms.
 
 Maintained by Zaqvierm, with AI-assisted development using OpenAI Codex. [Contributors](CONTRIBUTORS.md).
 
