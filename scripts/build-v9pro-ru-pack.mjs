@@ -11,6 +11,7 @@ import {
   transform,
   sameBytes,
   sha256,
+  wrapAct,
 } from "../src/firmware.mjs";
 
 // The base image is not distributed. Obtain the exact official V9 Pro 1015
@@ -151,17 +152,6 @@ const report = {
 };
 await writeFile(`${outputPath}.json`, `${JSON.stringify(report, null, 2)}\n`);
 console.log(JSON.stringify(report, null, 2));
-
-function wrapAct(aac) {
-  const padded = aac.length % 2 ? Uint8Array.from([...aac, 0]) : aac;
-  const out = new Uint8Array(padded.length + 2);
-  out.set([0xf1, 0xa2]);
-  for (let i = 0; i < padded.length; i += 2) {
-    out[i + 2] = padded[i + 1] ^ 0x08;
-    out[i + 3] = padded[i] ^ 0x14;
-  }
-  return out;
-}
 
 function makeWav(raw) {
   const sampleCount = raw.length / 2;
